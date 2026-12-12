@@ -2,6 +2,8 @@
 
 > A IA que caça a vaga perfeita para você em segundos.
 
+🌐 **Demo:** [vagacerta-ai.up.railway.app](https://vagacerta-ai.up.railway.app)
+
 ![Status](https://img.shields.io/badge/Status-Em%20Produção-brightgreen)
 ![Python](https://img.shields.io/badge/Python-3.13-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.135-green)
